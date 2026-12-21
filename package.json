@@ -1,5 +1,5 @@
 {
-  "name": "fizuli-lunch-delivery",
+  "name": "fizuli-restaurant",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -14,7 +14,6 @@
     "next": "14.2.15",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "stripe": "^22.4.0"
   },
   "devDependencies": {
     "@types/node": "20.16.11",
