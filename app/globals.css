@@ -49,8 +49,8 @@ button{font:inherit}
 .rooms{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .room-card{background:#e8e1d5;color:var(--ink)}
 .room-photo{height:310px;background-position:center;background-size:cover}
-.room-card:nth-child(1) .room-photo{background-image:url('/assets/interior.png')}
-.room-card:nth-child(2) .room-photo{background-image:url('/assets/restaurant-celebration.jpg')}
+.room-card:nth-child(1) .room-photo{background-image:url('/assets/room-small-table.png')}
+.room-card:nth-child(2) .room-photo{background-image:url('/assets/room-main.jpg')}
 .room-content{padding:30px}
 .room-content h3{font:400 36px Georgia,serif;margin:0 0 10px}
 .capacity{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
